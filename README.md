@@ -133,19 +133,21 @@ Centurion University of Technology and Management
 
 ---
 
+
 ### 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=TBinitPatra&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+<img src="./profile/stats.svg" height="165" alt="GitHub Stats" />
 
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=TBinitPatra&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165" alt="Most Used Languages" />
+<img src="./profile/top-langs.svg" height="165" alt="Most Used Languages" />
 
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=TBinitPatra&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 
 </div>
+
 
 ---
 
