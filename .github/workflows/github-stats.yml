@@ -16,13 +16,15 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      
       - name: Generate GitHub Stats
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=TBinitPatra&show_icons=true&theme=tokyonight&hide_border=true
+          options: username=TBinitPatra&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&show=all_time_contribs
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
 
       - name: Generate Top Languages
         uses: stats-organization/github-readme-stats-action@v2
